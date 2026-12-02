@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "CellGemma-E4B WHT128-HLUT4 Cloud TPU Trillium & Free-Colab JAX/Pallas VMEM Runtime"
+message: "If you use this runtime or the calibrated WHT128-HLUT4 checkpoint, please cite it as below."
+type: software
+license: Apache-2.0
+version: "1.0.0-tpu-trillium-all-hbm"
+date-released: "2026-12-01"
+repository-code: "https://github.com/bespokeontology/cellgemma-e4b-tpu"
+url: "https://huggingface.co/kapitoshkina-ai/CellGemma-E4B-WHT128-HLUT4"
+authors:
+  - name: "bespoke ontology"
+  - name: "Baidu ERNIE 5.5 Flash Preview"
+  - name: "Google Gemini"
+keywords:
+  - cellgemma
+  - gemma4
+  - cloud-tpu
+  - tpu-v6e
+  - tpu-v5e
+  - jax
+  - pallas
+  - wht128-hlut4
+  - single-cell-transcriptomics
